@@ -8,9 +8,9 @@ on:
       - '**'
 
 env:
-  COMMS_TAG: develop
-  COMMSDSL_TAG: develop
-  CC_TOOLS_QT_TAG: develop
+  COMMS_TAG: v5.5.3
+  COMMSDSL_TAG: v8.1.1
+  CC_TOOLS_QT_TAG: v6.0.9
   WIN_BOOST_VERSION: "1.87.0"
   WIN_BOOST_DIR: "C:/local/boost_1_87_0"
 
@@ -89,17 +89,6 @@ jobs:
         cc_ver: [14, 15]
         cpp: [11, 14, 17, 20, 23]
         qt_ver: [6]
-        exclude:
-          - cc_ver: 9
-            cpp: 23
-          - cc_ver: 10
-            cpp: 23
-          - cc_ver: 11
-            cpp: 23
-          - cc_ver: 12
-            cpp: 23
-          - cc_ver: 13
-            cpp: 23
 
     steps:
     - uses: actions/checkout@v4
