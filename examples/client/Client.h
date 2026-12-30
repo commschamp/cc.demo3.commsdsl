@@ -35,9 +35,9 @@ public:
 
     using InputMsg =
         cc_demo3::Message<
-            comms::option::ReadIterator<const std::uint8_t*>,
-            comms::option::Handler<Client>,
-            comms::option::NameInterface
+            comms::option::app::ReadIterator<const std::uint8_t*>,
+            comms::option::app::Handler<Client>,
+            comms::option::app::NameInterface
         >;
 
     void handle(InputMsg&);
@@ -47,10 +47,10 @@ private:
 
     using OutputMsg =
         cc_demo3::Message<
-            comms::option::WriteIterator<std::back_insert_iterator<std::vector<std::uint8_t> > >,
-            comms::option::LengthInfoInterface,
-            comms::option::IdInfoInterface,
-            comms::option::NameInterface
+            comms::option::app::WriteIterator<std::back_insert_iterator<std::vector<std::uint8_t> > >,
+            comms::option::app::LengthInfoInterface,
+            comms::option::app::IdInfoInterface,
+            comms::option::app::NameInterface
         >;
 
     using AllInputMessages = cc_demo3::input::ClientInputMessages<InputMsg>;
