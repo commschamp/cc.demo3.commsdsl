@@ -44,7 +44,7 @@ option (DEMO3_BUILD_EXAMPLES "Build examples." ON)
 # COMMSDSL2LATEX_EXTRA_ARGS - Extra arguments to pass to "commsdsl2latex"
 # COMMSDSL2WIRESHARK_EXTRA_ARGS - Extra arguments to pass to "commsdsl2wireshark"
 
-set (DEMO3_VERSION "3.0.8")
+set (DEMO3_VERSION "3.1")
 set (DEMO3_MIN_COMMSDSL_VERSION "8.3")
 
 if (("${CMAKE_VERSION}" VERSION_GREATER_EQUAL "3.30") AND
